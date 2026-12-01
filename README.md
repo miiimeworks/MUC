@@ -142,7 +142,8 @@ An error occurs if one entry finds two or more files, or if no entry finds a fil
 > This Program was created with AutoIt. Some antivirus programs may incorrectly detect it as a virus.  
 > 본 프로그램은 AutoIt으로 제작되었습니다. 일부 백신이 바이러스로 오진 할 수 있습니다. 
 
-**File Checksum (SHA-256) :** `eb786d98123746c36c3b8ac4b85faab95bdeee1f6a7c2c5d2a3908e69b551d1f`
+**File Checksum (SHA-256) :** `eb786d98123746c36c3b8ac4b85faab95bdeee1f6a7c2c5d2a3908e69b551d1f`  
+**Archive Password (False-positive prevention) :** `miiime.com`  
 
 ---
 
